@@ -4,7 +4,8 @@ path: `/sms`
 
 post: `/`
 
-params: ```
+params: 
+```
 {
   phone: string
 }
@@ -15,7 +16,8 @@ params: ```
 
 post `/verily`
 
-params: ```
+params: 
+```
 {
   phone: string,
   code: string
