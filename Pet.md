@@ -22,7 +22,7 @@ post: `/pet?user_id={id}`
     "date_of_birth": "yyyy-mm-dd",
     "category": "cat | dog | other",
     "origin": "family | field",
-    "live_status": PetLiveStatus,
+    "live_status": Object.keys(PetLiveStatus),
     "salvor_id": number,
     "adopter_id": number,
     "owner_id": number, // 可选，根据领养状态修改
@@ -43,7 +43,7 @@ put: `/pet/{id}?user_id={id}`
     "date_of_birth": "yyyy-mm-dd",
     "category": "cat | dog | other",
     "origin": "family | field",
-    "live_status": PetLiveStatus,
+    "live_status": Object.keys(PetLiveStatus),
     "salvor_id": number,
     "adopter_id": number,
     "owner_id": number, // 可选，根据领养状态修改
