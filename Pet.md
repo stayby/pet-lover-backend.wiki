@@ -10,6 +10,21 @@ const PetLiveStatus = {
 
 ```
 
+### 获取宠物列表
+
+get: `/pet`
+
+query: 
+```
+{
+   user_id: number // 获取owner 是这个id 的动物
+}
+```
+
+### 获取宠物信息
+
+public get: `/pet/{id}`
+
 
 ### 新增一个宠物
 
@@ -56,4 +71,6 @@ put: `/pet/{id}?user_id={id}`
 ### 删除动物
 
 
-delete: `/pet/{id}?user_id={}`
+delete: `/pet/{id}?user_id={user_id}`
+
+
