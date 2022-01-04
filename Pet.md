@@ -73,4 +73,7 @@ put: `/pet/{id}?user_id={id}`
 
 delete: `/pet/{id}?user_id={user_id}`
 
+### 上传照片
+
+post `/pet/:id/album`
 
