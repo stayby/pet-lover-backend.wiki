@@ -77,3 +77,33 @@ delete: `/pet/{id}?user_id={user_id}`
 
 post `/pet/:id/album`
 
+
+## 宠物标签
+
+```
+{
+  name: string,
+  category:  string
+}
+```
+
+### 保存新标签
+
+post： `/pet/tag`
+
+
+### 修改
+
+post: `/pet/tag/:id`
+
+
+### 删除标签
+
+delete: `/pet/tag/:id`
+
+
+### 获取列表
+
+get: `/pet/tags`
+
+
